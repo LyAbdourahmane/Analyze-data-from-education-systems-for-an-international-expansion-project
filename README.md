@@ -1,4 +1,4 @@
-#  Expansion Internationale — Stratégie guidée par la Data
+#  Expansion Internationale : Stratégie guidée par la Data
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)  
 ![Poetry](https://img.shields.io/badge/Poetry-dependencies-brightgreen?logo=poetry)  
@@ -39,14 +39,14 @@ Les livrables incluent :
 ---
 
 ## Données analysées
-Sources : **World Bank — Education Statistics (EdStats)**  
+Sources : **World Bank, Education Statistics (EdStats)**  
 - `EdStatsCountry` (886 930 lignes, 70 colonnes) : métadonnées pays.  
 - `EdStatsSeries` (3 665 indicateurs initiaux) : définitions et catégories.  
 - `EdStatsData` (643 638 lignes, 5 colonnes) : observations pays × indicateurs × années.  
 - `EdStatsCountry-Series` & `EdStatsFootNote` : tables auxiliaires.  
 
-Période couverte : **1970 – 2100**.  
-Après nettoyage, l’analyse s’est concentrée sur la période **2010–2015** pour maximiser la complétude.  
+Période couverte : **1970-2100**.  
+Après nettoyage, l’analyse s’est concentrée sur la période **2010-2015** pour maximiser la complétude.  
 
 ---
 
@@ -60,7 +60,7 @@ Après nettoyage, l’analyse s’est concentrée sur la période **2010–2015*
 ### 2. Sélection des indicateurs & années
 - Réduction des **3 665 indicateurs → 1 771** en filtrant par **7 catégories clés** alignées avec l’expansion EdTech.  
 - Suppression des années futures ou peu renseignées.  
-- Fenêtre retenue : **2010–2015**.  
+- Fenêtre retenue : **2010-2015**.  
 
 ### 3. Complétude & pertinence
 - Calcul des proportions de valeurs renseignées par année et indicateur.  
@@ -89,12 +89,12 @@ Après nettoyage, l’analyse s’est concentrée sur la période **2010–2015*
 ## Résultats
 
 ### Indicateurs clés retenus
-- `IT.NET.USER.P2` — Utilisateurs d’Internet pour 100 habitants.  
-- `NY.GDP.PCAP.CD` — PIB par habitant (USD courants).  
-- `SE.SEC.AGES` — Âge officiel d’entrée dans l’enseignement secondaire.  
-- `SE.SEC.DURS` — Durée du cycle secondaire (années).  
-- `SP.SEC.TOTL.IN` — Effectif total d’élèves inscrits au secondaire.  
-- `indi_EcoNum` — Score composite de modernisation économique & numérique (créé).  
+- `IT.NET.USER.P2` : Utilisateurs d’Internet pour 100 habitants.  
+- `NY.GDP.PCAP.CD` : PIB par habitant (USD courants).  
+- `SE.SEC.AGES` : Âge officiel d’entrée dans l’enseignement secondaire.  
+- `SE.SEC.DURS` : Durée du cycle secondaire (années).  
+- `SP.SEC.TOTL.IN` : Effectif total d’élèves inscrits au secondaire.  
+- `indi_EcoNum` : Score composite de modernisation économique & numérique (créé).  
 
 ### Top pays par **score global**
 - **Suisse, Norvège, Suède, Danemark, Islande, Allemagne, Finlande, États-Unis, Japon, Royaume-Uni, Luxembourg, Pays-Bas, Canada, Corée du Sud, France, Australie, Italie, Belgique, Pologne, République Tchèque**.  
@@ -152,6 +152,6 @@ poetry shell
 ## Licence & attribution
 
 * **Code** : MIT
-* **Données** : © [Banque mondiale — Education Statistics](https://datacatalog.worldbank.org/dataset/education-statistics)
+* **Données** : © [Banque mondiale, Education Statistics](https://datacatalog.worldbank.org/dataset/education-statistics)
 
 ---
